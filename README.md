@@ -1,8 +1,8 @@
 # 💫 About Me:
-**🧑‍🎓 Студент**<br>**🐍 Python разработчик**<br>**👨‍💻 Вечно обучаюсь**<br>**🎮 Люблю гейминг**
+#🧑‍🎓 Студент<br>#🐍 Python разработчик<br>#👨‍💻 Вечно обучаюсь<br>#🎮 Люблю гейминг
 
 
-## 🌐 Socials:
+# 🌐 Socials:
 [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/https://stackoverflow.com/users/32879457/argentt) 
 
 # 💻 Tech Stack:
