@@ -1,9 +1,8 @@
 # 💫 About Me:
 
-> 🧑‍🎓 **Студент**  
+> 🧑‍🎓 **Student**  
 > 🐍 **Python Developer**  
-> 👨‍💻 **Всегда изучаю что-то новое**  
-> 🎮 **Любитель видеоигр**
+> 👨‍💻 **Likes Neural Networks and ML**  
 
 
 # 🌐 Socials:
